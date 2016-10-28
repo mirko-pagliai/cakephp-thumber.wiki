@@ -50,3 +50,21 @@ In addition, you can use the `fullBase` option.
     resize(string $path, array $params [], array $options [])
 
 Creates a resized thumbnail and returns a formatted `img` element.
+
+    resizeUrl(string $path, array $params [], array $options [])
+
+As for `resize()` method, but it returns the thumnail url.
+
+## Parameters
+**string $path**  
+Path of the image from which to create the thumbnail.
+
+**array $params**  
+Parameters for creating the thumbnail. You can use:
+* `height` (`int`);
+* `width` (`int`);
+* `format` (`string`, thumbnail format. Default `jpg`).
+
+**array $options** optional   
+Array of HTML attributes for the `img` element, as for the method `HtmlHelper::image()`.  
+In addition, you can use the `fullBase` option.
