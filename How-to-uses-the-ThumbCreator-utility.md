@@ -22,7 +22,7 @@ Example:
 
 Note that the `save()` method returns the path of the thumbnail.
 
-## Methods
+# Methods
 You can call one (or more) methods that alter the original image.
 
 ## crop()
@@ -74,3 +74,15 @@ Required heigth
 **array $options**. You can use:  
 * `aspectRatio` (`bool`, constraint the current aspect-ratio if the image, default `true`);
 * `upsize` (`bool`, keep image from being upsized, default `true`).
+
+# Save the thumbnail
+## save()
+    save(array $options = [])
+
+Saves the thumbnail and returns its path.
+
+### Parameters
+**array $options**. You can use:  
+* `format` (`string`, thumbnail format. By default, it uses the same format of the original image);
+* `quality` (`int`, define optionally the quality of the image, from 0 (poor quality, small file) to 100 (best quality, big file). Quality is only for the `jpg` format. The default value is 90);
+* `target` (`string`, custom full path target for the thumbnail. By default, the path is automatically set).
