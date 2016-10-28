@@ -28,6 +28,9 @@ You can call one (or more) methods that alter the original image.
 ## crop()
     crop(int $width = null, int $heigth = null, array $options = [])
 
+It crops the image, cutting out a rectangular part of the image.  
+You can define optional coordinates to move the top-left corner of the cutout to a certain position.
+
 ### Parameters
 **int $width**  
 Required width
@@ -36,6 +39,25 @@ Required width
 Required heigth
 
 **array $options**
-Options for the thumbnail. You can use:
+Options for the thumbnail. You can use:  
 * `x` (`int`, x-coordinate of the top-left corner if the rectangular cutout. By default the rectangular part will be centered on the current image);
 * `y` (`int`, y-coordinate of the top-left corner if the rectangular cutout. By default the rectangular part will be centered on the current image).
+
+## fit()
+
+    fit(int $width = null, int $heigth = null, array $options = [])
+
+It resizes the image, combining cropping and resizing to format image in a smart way. It will find the best fitting aspect ratio on the current image automatically, cut it out and resize it to the given dimension.
+
+### Parameters
+**int $width**  
+Required width
+
+**int $width**  
+Required heigth
+
+**array $options**. You can use:  
+* `upsize` (`bool`, keep image from being upsized, default `true`);
+* `position` (`string`, position where cutout will be positioned. By default the best fitting aspect ration is centered. For possibile values, see [here](http://image.intervention.io/api/fit)).
+
+## resize()
