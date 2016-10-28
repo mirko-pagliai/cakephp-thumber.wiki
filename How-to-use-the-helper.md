@@ -1,0 +1,17 @@
+# Crop
+    crop(string $path, array $params [], array $options [])
+
+Creates a thumbnail, cutting out a rectangular part of the image, and returns a formatted `img` element.  
+You can define optional coordinates to move the top-left corner of the cutout to a certain position.
+
+
+# Fit
+    fit(string $path, array $params [], array $options [])
+
+Creates a thumbnail, combining cropping and resizing to format image in a smart way, and returns a formatted `img` element.  
+This method will find the best fitting aspect ratio on the current image automatically, cuts it out and resizes it to the given dimension.
+
+# Resize
+    resize(string $path, array $params [], array $options [])
+
+Creates a resized thumbnail and returns a formatted `img` element.
