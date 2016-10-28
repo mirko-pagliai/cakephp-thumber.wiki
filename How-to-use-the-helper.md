@@ -4,6 +4,19 @@
 Creates a thumbnail, cutting out a rectangular part of the image, and returns a formatted `img` element.  
 You can define optional coordinates to move the top-left corner of the cutout to a certain position.
 
+## Parameters
+**string $path**  
+Path of the image from which to create the thumbnail.
+
+**array $params**  
+Parameters for creating the thumbnail. You can use:
+* `height` (`int`);
+* `width` (`int`);
+* `format` (`string`, thumbnail format. Default `jpg`).
+
+**array $options**  
+Array of HTML attributes for the `img` element, as for the method `HtmlHelper::image()`.  
+In addition, you can use the `fullBase` option.
 
 # Fit
     fit(string $path, array $params [], array $options [])
