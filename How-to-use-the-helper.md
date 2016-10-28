@@ -1,4 +1,4 @@
-# `crop()` and `cropUrl()`
+## `crop()` and `cropUrl()`
     crop(string $path, array $params [], array $options [])
 
 It creates a thumbnail, cutting out a rectangular part of the image, and returns a formatted `img` element.  
@@ -8,7 +8,7 @@ You can define optional coordinates to move the top-left corner of the cutout to
 
 As for `crop()` method, but it returns the thumnail url.
 
-## Parameters
+### Parameters
 **string $path**  
 Path of the image from which to create the thumbnail.  
 It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
@@ -25,7 +25,7 @@ Parameters for creating the thumbnail. You can use:
 Array of HTML attributes for the `img` element, as for the method `HtmlHelper::image()`.  
 In addition, you can use the `fullBase` option.
 
-# `fit()` and `fitUrl()`
+## `fit()` and `fitUrl()`
     fit(string $path, array $params [], array $options [])
 
 It creates a thumbnail, combining cropping and resizing to format image in a smart way, and returns a formatted `img` element.  
@@ -35,7 +35,7 @@ This method will find the best fitting aspect ratio on the current image automat
 
 As for `fit()` method, but it returns the thumnail url.
 
-## Parameters
+### Parameters
 **string $path**  
 Path of the image from which to create the thumbnail.  
 It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
@@ -48,12 +48,11 @@ Parameters for creating the thumbnail. You can use:
 * `upsize` (`bool`, keep image from being upsized, default `true`);
 * `position` (`string`, position where cutout will be positioned. By default the best fitting aspect ration is centered. For possibile values, see [here](http://image.intervention.io/api/fit)).
 
-
 **array $options** optional   
 Array of HTML attributes for the `img` element, as for the method `HtmlHelper::image()`.  
 In addition, you can use the `fullBase` option.
 
-# `resize()` and `resizeUrl()`
+## `resize()` and `resizeUrl()`
     resize(string $path, array $params [], array $options [])
 
 Creates a resized thumbnail and returns a formatted `img` element.
@@ -62,7 +61,7 @@ Creates a resized thumbnail and returns a formatted `img` element.
 
 As for `resize()` method, but it returns the thumnail url.
 
-## Parameters
+### Parameters
 **string $path**  
 Path of the image from which to create the thumbnail.  
 It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
