@@ -14,7 +14,7 @@ Parameters for creating the thumbnail. You can use:
 * `width` (`int`);
 * `format` (`string`, thumbnail format. Default `jpg`).
 
-**array $options**  
+**array $options** optional   
 Array of HTML attributes for the `img` element, as for the method `HtmlHelper::image()`.  
 In addition, you can use the `fullBase` option.
 
