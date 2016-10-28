@@ -10,7 +10,8 @@ As for `crop()` method, but it returns the thumnail url.
 
 ## Parameters
 **string $path**  
-Path of the image from which to create the thumbnail.
+Path of the image from which to create the thumbnail.  
+It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
 
 **array $params**  
 Parameters for creating the thumbnail. You can use:
@@ -34,7 +35,8 @@ As for `fit()` method, but it returns the thumnail url.
 
 ## Parameters
 **string $path**  
-Path of the image from which to create the thumbnail.
+Path of the image from which to create the thumbnail.  
+It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
 
 **array $params**  
 Parameters for creating the thumbnail. You can use:
@@ -57,7 +59,8 @@ As for `resize()` method, but it returns the thumnail url.
 
 ## Parameters
 **string $path**  
-Path of the image from which to create the thumbnail.
+Path of the image from which to create the thumbnail.  
+It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
 
 **array $params**  
 Parameters for creating the thumbnail. You can use:
