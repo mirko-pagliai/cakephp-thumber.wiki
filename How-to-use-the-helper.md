@@ -17,7 +17,9 @@ It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
 Parameters for creating the thumbnail. You can use:
 * `height` (`int`);
 * `width` (`int`);
-* `format` (`string`, thumbnail format. Default `jpg`).
+* `format` (`string`, thumbnail format. Default `jpg`);
+* `x` (`int`, x-coordinate of the top-left corner if the rectangular cutout. By default the rectangular part will be centered on the current image);
+* `y` (`int`, y-coordinate of the top-left corner if the rectangular cutout. By default the rectangular part will be centered on the current image).
 
 **array $options** optional   
 Array of HTML attributes for the `img` element, as for the method `HtmlHelper::image()`.  
@@ -42,7 +44,10 @@ It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
 Parameters for creating the thumbnail. You can use:
 * `height` (`int`);
 * `width` (`int`);
-* `format` (`string`, thumbnail format. Default `jpg`).
+* `format` (`string`, thumbnail format. Default `jpg`);
+* `upsize` (`bool`, keep image from being upsized, default `true`);
+* `position` (`string`, position where cutout will be positioned. By default the best fitting aspect ration is centered. For possibile values, see [here](http://image.intervention.io/api/fit)).
+
 
 **array $options** optional   
 Array of HTML attributes for the `img` element, as for the method `HtmlHelper::image()`.  
@@ -66,7 +71,9 @@ It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
 Parameters for creating the thumbnail. You can use:
 * `height` (`int`);
 * `width` (`int`);
-* `format` (`string`, thumbnail format. Default `jpg`).
+* `format` (`string`, thumbnail format. Default `jpg`);
+* `aspectRatio` (`bool`, constraint the current aspect-ratio if the image, default `true`);
+* `upsize` (`bool`, keep image from being upsized, default `true`).
 
 **array $options** optional   
 Array of HTML attributes for the `img` element, as for the method `HtmlHelper::image()`.  
