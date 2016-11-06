@@ -1,5 +1,7 @@
 `ThumbHelper` allows you to create thumbnails on the fly from your templates.
 
+Before you start to use it, remember that you have to [load the helper](http://book.cakephp.org/3.0/en/views/helpers.html#configuring-helpers).
+
 ## `crop()` and `cropUrl()`
     crop(string $path, array $params [], array $options [])
 
