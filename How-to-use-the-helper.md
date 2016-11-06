@@ -2,6 +2,15 @@
 
 Before you start to use it, remember that you have to [load the helper](http://book.cakephp.org/3.0/en/views/helpers.html#configuring-helpers).
 
+***
+
+- [`crop()` and `cropUrl()`](#-crop----and--cropurl---)
+  * [Parameters for `crop()` and `cropUrl()`](#parameters-for--crop----and--cropurl---)
+- [`fit()` and `fitUrl()`](#-fit----and--fiturl---)
+  * [Parameters for `fit()` and `fitUrl()`](#parameters-for--fit----and--fiturl---)
+- [`resize()` and `resizeUrl()`](#-resize----and--resizeurl---)
+  * [Parameters for `resize()` and `resizeUrl()`](#parameters-for--resize----and--resizeurl---)
+
 ## `crop()` and `cropUrl()`
     crop(string $path, array $params [], array $options [])
 
@@ -12,7 +21,7 @@ You can define optional coordinates to move the top-left corner of the cutout to
 
 As for `crop()` method, but it returns the thumnail url.
 
-### Parameters
+### Parameters for `crop()` and `cropUrl()`
 **string $path**  
 Path of the image from which to create the thumbnail. It can be:
 * a relative path (to `APP/webroot/img`);
@@ -42,7 +51,7 @@ This method will find the best fitting aspect ratio on the current image automat
 
 As for `fit()` method, but it returns the thumnail url.
 
-### Parameters
+### Parameters for `fit()` and `fitUrl()`
 **string $path**  
 Path of the image from which to create the thumbnail. It can be:
 * a relative path (to `APP/webroot/img`);
@@ -71,7 +80,7 @@ Creates a resized thumbnail and returns a formatted `img` element.
 
 As for `resize()` method, but it returns the thumnail url.
 
-### Parameters
+### Parameters for `resize()` and `resizeUrl()`
 **string $path**  
 Path of the image from which to create the thumbnail. It can be:
 * a relative path (to `APP/webroot/img`);
