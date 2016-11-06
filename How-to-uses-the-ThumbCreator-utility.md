@@ -1,19 +1,30 @@
 # Basic operation
-You have to follow three steps:
+To create a thumbnail, you have to follow three steps:
 
-1. instantiate the class, passing the path of a file as a parameter to the constructor.  
-The path can be a relative path (to `APP/webroot/img`), a full path or a remote url.  
+## Instantiate the class
+Instantiate the class, passing the path of a file as a parameter to the constructor.  
 Example:
 
         $thumber = new ThumbCreator('400x400.gif');
 
-2. call one (or more) methods that alter the original image.  
+The path can be:
+
+* a relative path (to `APP/webroot/img`);
+* a relative path using [plugin syntax](http://book.cakephp.org/3.0/en/appendices/glossary.html#term-plugin-syntax);
+* a full path;
+* a remote url.
+
+## Call methods
+Call one (or more) methods that alter the original image.  
 Example:
 
         $thumber = new ThumbCreator('400x400.gif');
         $thumber->resize(200);
 
-3. save the thumbnail, calling the `save()` method.  
+See the methods list below.
+
+## Save the thumbnail
+Save the thumbnail, calling the `save()` method.  
 Example:
 
         $thumber = new ThumbCreator('400x400.gif');
@@ -21,6 +32,8 @@ Example:
         $thumb = $thumber->save();
 
 Note that the `save()` method returns the path of the thumbnail.
+
+See the arguments for the `save()` method below.
 
 # Methods
 You can call one (or more) methods that alter the original image.
