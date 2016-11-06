@@ -1,3 +1,5 @@
+`ThumbHelper` allows you to create thumbnails on the fly from your templates.
+
 ## `crop()` and `cropUrl()`
     crop(string $path, array $params [], array $options [])
 
@@ -10,8 +12,11 @@ As for `crop()` method, but it returns the thumnail url.
 
 ### Parameters
 **string $path**  
-Path of the image from which to create the thumbnail.  
-It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
+Path of the image from which to create the thumbnail. It can be:
+* a relative path (to `APP/webroot/img`);
+* a relative path using [plugin syntax](http://book.cakephp.org/3.0/en/appendices/glossary.html#term-plugin-syntax);
+* a full path;
+* a remote url.
 
 **array $params**  
 Parameters for creating the thumbnail. You can use:
@@ -37,8 +42,11 @@ As for `fit()` method, but it returns the thumnail url.
 
 ### Parameters
 **string $path**  
-Path of the image from which to create the thumbnail.  
-It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
+Path of the image from which to create the thumbnail. It can be:
+* a relative path (to `APP/webroot/img`);
+* a relative path using [plugin syntax](http://book.cakephp.org/3.0/en/appendices/glossary.html#term-plugin-syntax);
+* a full path;
+* a remote url.
 
 **array $params**  
 Parameters for creating the thumbnail. You can use:
@@ -63,8 +71,11 @@ As for `resize()` method, but it returns the thumnail url.
 
 ### Parameters
 **string $path**  
-Path of the image from which to create the thumbnail.  
-It can be a relative path (to `APP/webroot/img`), a full path or a remote url.
+Path of the image from which to create the thumbnail. It can be:
+* a relative path (to `APP/webroot/img`);
+* a relative path using [plugin syntax](http://book.cakephp.org/3.0/en/appendices/glossary.html#term-plugin-syntax);
+* a full path;
+* a remote url.
 
 **array $params**  
 Parameters for creating the thumbnail. You can use:
