@@ -22,7 +22,7 @@ Path of the image from which to create the thumbnail. It can be:
 Parameters for creating the thumbnail. You can use:
 * `height` (`int`);
 * `width` (`int`);
-* `format` (`string`, thumbnail format. Default `jpg`);
+* `format` (`string`, thumbnail format. Valid values: `bmp`, `gif`, `ico`, `jpg`, `png`, `psd`, `tiff`. Default `jpg`);
 * `x` (`int`, x-coordinate of the top-left corner if the rectangular cutout. By default the rectangular part will be centered on the current image);
 * `y` (`int`, y-coordinate of the top-left corner if the rectangular cutout. By default the rectangular part will be centered on the current image).
 
@@ -52,7 +52,7 @@ Path of the image from which to create the thumbnail. It can be:
 Parameters for creating the thumbnail. You can use:
 * `height` (`int`);
 * `width` (`int`);
-* `format` (`string`, thumbnail format. Default `jpg`);
+* `format` (`string`, thumbnail format. Valid values: `bmp`, `gif`, `ico`, `jpg`, `png`, `psd`, `tiff`. Default `jpg`);
 * `upsize` (`bool`, keep image from being upsized, default `true`);
 * `position` (`string`, position where cutout will be positioned. By default the best fitting aspect ration is centered. For possibile values, see [here](http://image.intervention.io/api/fit)).
 
@@ -81,7 +81,7 @@ Path of the image from which to create the thumbnail. It can be:
 Parameters for creating the thumbnail. You can use:
 * `height` (`int`);
 * `width` (`int`);
-* `format` (`string`, thumbnail format. Default `jpg`);
+* `format` (`string`, thumbnail format. Valid values: `bmp`, `gif`, `ico`, `jpg`, `png`, `psd`, `tiff`. Default `jpg`);
 * `aspectRatio` (`bool`, constraint the current aspect-ratio if the image, default `true`);
 * `upsize` (`bool`, keep image from being upsized, default `true`).
 
