@@ -1,5 +1,5 @@
 # Basic operation
-To create a thumbnail, you have to follow three steps:
+To create a thumbnail, you have to follow three steps.
 
 ## Instantiate the class
 Instantiate the class, passing the path of a file as a parameter to the constructor.  
@@ -21,7 +21,7 @@ Example:
         $thumber = new ThumbCreator('400x400.gif');
         $thumber->resize(200);
 
-See the methods list below.
+See the [methods list](https://github.com/mirko-pagliai/cakephp-thumber/wiki/How-to-uses-the-ThumbCreator-utility#methods) below.
 
 ## Save the thumbnail
 Save the thumbnail, calling the `save()` method.  
@@ -31,9 +31,8 @@ Example:
         $thumber->resize(200);
         $thumb = $thumber->save();
 
-Note that the `save()` method returns the path of the thumbnail.
-
-See the arguments for the `save()` method below.
+Note that the `save()` method returns the path of the thumbnail.  
+See [how to use the `save()` method](https://github.com/mirko-pagliai/cakephp-thumber/wiki/How-to-uses-the-ThumbCreator-utility#save-the-thumbnail-1) below.
 
 # Methods
 You can call one (or more) methods that alter the original image.
@@ -96,6 +95,6 @@ Saves the thumbnail and returns its path.
 
 ### Parameters
 **array $options**. You can use:  
-* `format` (`string`, thumbnail format. By default, it uses the same format of the original image);
+* `format` (`string`, thumbnail format. Valid values: `bmp`, `gif`, `ico`, `jpg`, `png`, `psd`, `tiff`. By default, it uses the same format of the original image);
 * `quality` (`int`, define optionally the quality of the image, from 0 (poor quality, small file) to 100 (best quality, big file). Quality is only for the `jpg` format. The default value is 90);
 * `target` (`string`, custom full path target for the thumbnail. By default, the path is automatically set).
