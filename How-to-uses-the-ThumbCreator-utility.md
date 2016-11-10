@@ -1,5 +1,7 @@
 `ThumbCreator` is an utility to create thumbnails.
 
+***
+
 - [Basic operation](#basic-operation)
   * [Instantiate the class](#instantiate-the-class)
   * [Call methods](#call-methods)
