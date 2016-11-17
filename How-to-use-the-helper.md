@@ -2,6 +2,12 @@
 
 Before you start to use it, remember that you have to [load the helper](http://book.cakephp.org/3.0/en/views/helpers.html#configuring-helpers).
 
+* [crop() and <code>cropUrl()</code>](#crop-and-cropurl)
+* [fit() and <code>fitUrl()</code>](#fit-and-fiturl)
+* [resize() and <code>resizeUrl()</code>](#resize-and-resizeurl)
+
+***
+
 ## `crop()` and `cropUrl()`
     crop(string $path, array $params [], array $options [])
 
