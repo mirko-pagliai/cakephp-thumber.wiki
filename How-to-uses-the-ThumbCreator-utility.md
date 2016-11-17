@@ -1,5 +1,15 @@
 `ThumbCreator` is an utility to create thumbnails.
 
+* [Basic operation](#basic-operation)
+* [Methods](#methods)
+   * [crop()](#crop)
+   * [fit()](#fit)
+   * [resize()](#resize)
+* [Save the thumbnail](#save-the-thumbnail)
+   * [save()](#save)
+
+***
+
 # Basic operation
 To create a thumbnail, you have to follow three steps:
 
