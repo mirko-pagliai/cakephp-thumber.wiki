@@ -2,11 +2,12 @@
 
 * [Basic operation](#basic-operation)
 * [Methods](#methods)
-   * [crop()](#crop)
-   * [fit()](#fit)
-   * [resize()](#resize)
+   * [<code>crop()</code>](#crop)
+   * [<code>fit()</code>](#fit)
+   * [<code>resize()</code>](#resize)
+   * [<code>resizeCanvas()</code>](#resizecanvas)
 * [Save the thumbnail](#save-the-thumbnail)
-   * [save()](#save)
+   * [<code>save()</code>](#save)
 
 ***
 
@@ -114,3 +115,23 @@ Saves the thumbnail and returns its path.
 * `format` (`string`, thumbnail format. Valid values: `bmp`, `gif`, `ico`, `jpg`, `png`, `psd`, `tiff`. By default, it uses the same format of the original image);
 * `quality` (`int`, define optionally the quality of the image, from 0 (poor quality, small file) to 100 (best quality, big file). Quality is only for the `jpg` format. The default value is 90);
 * `target` (`string`, custom full path target for the thumbnail. By default, the path is automatically set).
+
+***
+
+## `resizeCanvas()`
+    resizeCanvas(int $width, int $heigth = null, array $options = [])
+
+It resizes the boundaries of the current image to given width and height. An anchor can be defined to determine from what point of the image the resizing is going to happen. Set the mode to relative to add or subtract the  pass a background color for the emerging area of the image
+
+**Parameters for `resizeCanvas()`**  
+*int $width*  
+Required width
+
+*int $width*  
+Required heigth
+
+*array $options*. You can use:  
+* `anchor` (`string`, the point from where the image resizing is going to happen. Valid values: `top-left`, `top`, `top-right`, `left`, `center`, `right`, `bottom-left`, `bottom`, `bottom-right`. Default `center`);
+* `relative` (`bool`, determine that the resizing is going to happen in relative mode. Meaning that the values of width or height will be added or substracted from the current height of the image. Default `false`);
+* `anchor` (`string`, the point from where the image resizing is going to happen. Valid values: `top-left`, `top`, `top-right`, `left`, `center`, `right`, `bottom-left`, `bottom`, `bottom-right`. Default `center`);
+* `bgcolor` (`string`, a background color for the new areas of the image. Default `#ffffff`).
