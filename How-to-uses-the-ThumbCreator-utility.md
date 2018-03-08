@@ -104,18 +104,6 @@ Required heigth
 * `aspectRatio` (`bool`, constraint the current aspect-ratio if the image, default `true`);
 * `upsize` (`bool`, keep image from being upsized, default `true`).
 
-# Save the thumbnail
-## `save()`
-    save(array $options = [])
-
-Saves the thumbnail and returns its path.
-
-**Parameters for `save()`**  
-*array $options*. You can use:  
-* `format` (`string`, thumbnail format. Valid values: `bmp`, `gif`, `ico`, `jpg`, `png`, `psd`, `tiff`. By default, it uses the same format of the original image);
-* `quality` (`int`, define optionally the quality of the image, from 0 (poor quality, small file) to 100 (best quality, big file). Quality is only for the `jpg` format. The default value is 90);
-* `target` (`string`, custom full path target for the thumbnail. By default, the path is automatically set).
-
 ***
 
 ## `resizeCanvas()`
@@ -135,3 +123,15 @@ Required heigth
 * `relative` (`bool`, determine that the resizing is going to happen in relative mode. Meaning that the values of width or height will be added or substracted from the current height of the image. Default `false`);
 * `anchor` (`string`, the point from where the image resizing is going to happen. Valid values: `top-left`, `top`, `top-right`, `left`, `center`, `right`, `bottom-left`, `bottom`, `bottom-right`. Default `center`);
 * `bgcolor` (`string`, a background color for the new areas of the image. Default `#ffffff`).
+
+# Save the thumbnail
+## `save()`
+    save(array $options = [])
+
+Saves the thumbnail and returns its path.
+
+**Parameters for `save()`**  
+*array $options*. You can use:  
+* `format` (`string`, thumbnail format. Valid values: `bmp`, `gif`, `ico`, `jpg`, `png`, `psd`, `tiff`. By default, it uses the same format of the original image);
+* `quality` (`int`, define optionally the quality of the image, from 0 (poor quality, small file) to 100 (best quality, big file). Quality is only for the `jpg` format. The default value is 90);
+* `target` (`string`, custom full path target for the thumbnail. By default, the path is automatically set).
