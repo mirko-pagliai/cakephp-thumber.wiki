@@ -17,11 +17,11 @@ To create a thumbnail, you have to follow three steps:
 **1) Instantiate the class**  
 Instantiate the class, passing the path of a file as a parameter to the constructor.  
 Example:
-
-        $thumber = new ThumbCreator('400x400.gif');
+```php
+$thumber = new ThumbCreator('400x400.gif');
+```
 
 The path can be:
-
 * a relative path (to `APP/webroot/img`);
 * a relative path using [plugin syntax](http://book.cakephp.org/3.0/en/appendices/glossary.html#term-plugin-syntax);
 * a full path;
@@ -30,20 +30,20 @@ The path can be:
 **2) Call one (or more) optional methods**  
 Call one (or more) optional methods that alter the original image.  
 Example:
-
-        $thumber = new ThumbCreator('400x400.gif');
-        $thumber->resize(200);
-
+```php
+$thumber = new ThumbCreator('400x400.gif');
+$thumber->resize(200);
+```
 See the [methods list](https://github.com/mirko-pagliai/cakephp-thumber/wiki/How-to-uses-the-ThumbCreator-utility#methods) below.
 
 **3) Save the thumbnail**  
 Save the thumbnail, calling the `save()` method.  
 Example:
-
-        $thumber = new ThumbCreator('400x400.gif');
-        $thumber->resize(200);
-        $thumb = $thumber->save();
-
+```php
+$thumber = new ThumbCreator('400x400.gif');
+$thumber->resize(200);
+$thumb = $thumber->save();
+```
 Note that the `save()` method returns the path of the thumbnail.  
 See [how to use the `save()` method](https://github.com/mirko-pagliai/cakephp-thumber/wiki/How-to-uses-the-ThumbCreator-utility#save-the-thumbnail-1) below.
 
@@ -51,8 +51,9 @@ See [how to use the `save()` method](https://github.com/mirko-pagliai/cakephp-th
 You can call one (or more) methods that alter the original image.
 
 ## `crop()`
-    crop(int $width = null, int $heigth = null, array $options = [])
-
+```php
+crop(int $width = null, int $heigth = null, array $options = [])
+```
 It crops the image, cutting out a rectangular part of the image.  
 You can define optional coordinates to move the top-left corner of the cutout to a certain position.
 
@@ -71,8 +72,9 @@ Options for the thumbnail. You can use:
 ***
 
 ## `fit()`
-    fit(int $width = null, int $heigth = null, array $options = [])
-
+```php
+fit(int $width = null, int $heigth = null, array $options = [])
+```
 It resizes the image, combining cropping and resizing to format image in a smart way. It will find the best fitting aspect ratio on the current image automatically, cut it out and resize it to the given dimension.
 
 **Parameters for `fit()`**  
@@ -89,8 +91,9 @@ Required heigth
 ***
 
 ## `resize()`
-    resize(int $width = null, int $heigth = null, array $options = [])
-
+```php
+resize(int $width = null, int $heigth = null, array $options = [])
+```
 It resizes the image.
 
 **Parameters for `resize()`**  
@@ -107,8 +110,9 @@ Required heigth
 ***
 
 ## `resizeCanvas()`
-    resizeCanvas(int $width, int $heigth = null, array $options = [])
-
+```php
+resizeCanvas(int $width, int $heigth = null, array $options = [])
+```
 It resizes the boundaries of the current image to given width and height. An anchor can be defined to determine from what point of the image the resizing is going to happen. Set the mode to relative to add or subtract the  pass a background color for the emerging area of the image
 
 **Parameters for `resizeCanvas()`**  
@@ -126,8 +130,9 @@ Required heigth
 
 # Save the thumbnail
 ## `save()`
-    save(array $options = [])
-
+```php
+save(array $options = [])
+```
 Saves the thumbnail and returns its path.
 
 **Parameters for `save()`**  
