@@ -10,13 +10,14 @@ Before you start to use it, remember that you have to [load the helper](http://b
 ***
 
 ## `crop()` and `cropUrl()`
-    crop(string $path, array $params = [], array $options = [])
-
+```php
+crop(string $path, array $params = [], array $options = [])
+```
 It creates a thumbnail, cutting out a rectangular part of the image, and returns a formatted `img` element.  
 You can define optional coordinates to move the top-left corner of the cutout to a certain position.
-    
-    cropUrl(string $path, array $params = [], array $options = [])
-
+```php
+cropUrl(string $path, array $params = [], array $options = [])
+```
 As for `crop()` method, but it returns the thumbnail url.
 
 **Parameters for `crop()` and `cropUrl()`**  
@@ -40,13 +41,14 @@ Array of HTML attributes for the `img` element, as for the method `HtmlHelper::i
 In addition, you can use the `fullBase` option.
 
 ## `fit()` and `fitUrl()`
-    fit(string $path, array $params = [], array $options = [])
-
+```php
+fit(string $path, array $params = [], array $options = [])
+```
 It creates a thumbnail, combining cropping and resizing to format image in a smart way, and returns a formatted `img` element.  
 This method will find the best fitting aspect ratio on the current image automatically, cuts it out and resizes it to the given dimension.
-
-    fitUrl(string $path, array $params = [], array $options = [])
-
+```php
+fitUrl(string $path, array $params = [], array $options = [])
+```
 As for `fit()` method, but it returns the thumbnail url.
 
 **Parameters for `fit()` and `fitUrl()`**  
@@ -70,12 +72,13 @@ Array of HTML attributes for the `img` element, as for the method `HtmlHelper::i
 In addition, you can use the `fullBase` option.
 
 ## `resize()` and `resizeUrl()`
-    resize(string $path, array $params = [], array $options = [])
-
+```php
+resize(string $path, array $params = [], array $options = [])
+```
 Creates a resized thumbnail and returns a formatted `img` element.
-
-    resizeUrl(string $path, array $params = [], array $options = [])
-
+```php
+resizeUrl(string $path, array $params = [], array $options = [])
+```
 As for `resize()` method, but it returns the thumbnail url.
 
 **Parameters for `resize()` and `resizeUrl()`**  
@@ -99,12 +102,13 @@ Array of HTML attributes for the `img` element, as for the method `HtmlHelper::i
 In addition, you can use the `fullBase` option.
 
 ## `resizeCanvas()` and `resizeCanvasUrl()`
-    resizeCanvas(string $path, array $params = [], array $options = [])
-
+```php
+resizeCanvas(string $path, array $params = [], array $options = [])
+```
 Creates a resized canvas thumbnail and returns a formatted `img` element.
-
-    resizeCanvasUrl(string $path, array $params = [], array $options = [])
-
+```php
+resizeCanvasUrl(string $path, array $params = [], array $options = [])
+```
 As for `resizeCanvas()` method, but it returns the thumbnail url.
 
 **Parameters for `resizeCanvas()` and `resizeCanvasUrl()`**  
